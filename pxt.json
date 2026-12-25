@@ -1,0 +1,19 @@
+{
+    "name": "viet-tts",
+    "version": "0.1.0",
+    "description": "Bo tong hop giong noi tieng Viet sieu nhe cho micro:bit V2",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "targetVersions": {
+        "target": "6.0.28",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
